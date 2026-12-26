@@ -97,5 +97,38 @@ Fatal error: Cannot override final method Product::getSku() in C:\Users\jepht\On
 This happens because the getSku() method was declared final in the Product class.
 The final keyword prevents child classes from overriding that method. This ensures that all subclasses use the original getSku() implementation from Product.
 
+
+---
+
+## Question 3: Polymorphism
+
+- How to run: <br>
+Open the terminal inside the q1-encapsulation folder and run: php index.php
+
+### Program Output
+===== CHECKOUT PAYMENT METHODS ===== 
+
+Amount: GHS 200.00 | Method: MTN Mobile Money (0241262967) | Fee: GHS 2.00 | Total: GHS 202.00 <br>
+Amount: GHS 200.00 | Method: Card Payment ending in 3456 | Fee: GHS 5.00 | Total: GHS 205.00 <br>
+Amount: GHS 200.00 | Method: Cash Payment | Fee: GHS 0.00 | Total: GHS 200.00 <br>
+Amount: GHS 200.00 | Method: Bank Transfer (GCB Bank) | Fee: GHS 3.50 | Total: GHS 203.50
+
+===== TOTAL PAYMENT FEES =====<br>
+Total fees: GHS 10.50
+
+===== INVALID PHONE NUMBER TEST ===== <br>
+Error: Phone number must be 10 digits starting with 0.
+
+===== TEST COMPLETE =====
+
+### Explantion:
+The checkout() function accepts a PaymentMethod interface as its parameter. Each payment class implements this interface and provides its own implementation of the getName() and getFee() methods. <br>
+When checkout() receives a payment object, it automatically calls the methods belonging to that particular object. For example, MobileMoney charges 1%, CardPayment charges 2.5%, CashPayment has no fee, and BankTransfer charges a flat fee of GHS 3.50.
+
+*To add a new payment method such as a gift voucher:* <br>
+To support a gift voucher, I would create a new GiftVoucher class that implements the PaymentMethod interface.
+The new class would provide its own getName() and getFee() methods according to the gift voucher's payment rules.
+I would not need to change the existing checkout() function or modify the existing payment classes because they already follow the PaymentMethod interface.This makes the program flexible and easier to maintain.
+
 ### AI Usage
 I used ChatGPT as an during this assignment. It helped me understand object-oriented programming concepts in PHP, provided guidance on writing and structuring my code, explained how different methods and properties work, and assisted me in identifying and correcting programming errors. I also used it to understand the requirements and test my solutions. I reviewed the code and used the explanations to improve my understanding of the concepts.
