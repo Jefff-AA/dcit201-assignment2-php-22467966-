@@ -8,7 +8,7 @@
 
 ## Question 1: Encapsulation
 
-- How to run <br>
+- How to run: <br>
 Open the terminal inside the q1-encapsulation folder and run: php index.php
 
 ### Program Output
