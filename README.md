@@ -48,8 +48,7 @@ Error: Cannot change readonly student ID.
 
 ===== TEST COMPLETE =====
 
-### Explanation: Private vs Readonly
-
+### Explanation: 
 Private: A private property can only be accessed directly within the class where it is declared. It protects data from being accessed or modified directly outside the class. <br>
 Readonly: A readonly property can be accessed from outside the class, but it cannot be reassigned after it has been initialized.
 
