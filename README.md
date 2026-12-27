@@ -3,7 +3,7 @@
 ## Object-Oriented Programming Principles in PHP
 
 **Name:** Jephthah Akunnor Annor  
-**Student ID:** 22467966
+**Student ID:** 22467966 <br>
 **GitHub Repository:** https://github.com/Jefff-AA/dcit201-assignment2-php-22467966-.git
 
 ## Question 1: Encapsulation
@@ -164,7 +164,8 @@ Markdown file saved: C:\Users\jepht\OneDrive\Desktop\dcit201-assignment2-php-224
 Error: Cannot instantiate ReportExporter because it is abstract.
 
 ===== TEST COMPLETE =====
-
+ 
+ ### Explanation:
  1. Why is "export()" final while "formatHeader()" and "formatRow()" are abstract? <br>
 The "export()" method is final to ensure all exporters follow the same process of generating the header, rows and footer. The "formatHeader()" and "formatRow()" methods are abstract because each exporter needs its own formatting style.
 
