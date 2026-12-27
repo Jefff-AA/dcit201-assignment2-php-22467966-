@@ -130,5 +130,48 @@ To support a gift voucher, I would create a new GiftVoucher class that implement
 The new class would provide its own getName() and getFee() methods according to the gift voucher's payment rules.
 I would not need to change the existing checkout() function or modify the existing payment classes because they already follow the PaymentMethod interface.This makes the program flexible and easier to maintain.
 
+## Question 4: Abstraction
+- How to run: <br>
+Open the terminal inside the q1-encapsulation folder and run: php index.php
+
+### Program Output
+===== STUDENT SCORE REPORTS =====
+
+===== CSV REPORT ===== <br>
+Student ID,Name,Score <br>
+22467966,Jephthah AkunnorAnnor,95 <br>
+22467967,Kinsley Mawuli,85 <br>
+22467968,Ronald Calvin,79 <br>
+Number of records: 3 <br>
+Generated on 2026-12-26 <br>
+
+===== MARKDOWN REPORT ===== <br>
+# Student Scores Report 
+
+| Student ID | Name | Score | <br>
+| --- | --- | --- | <br>
+| 22467966 | Jephthah AkunnorAnnor | 95 | <br>
+| 22467967 | Kinsley Mawuli | 85 | <br>
+| 22467968 | Ronald Calvin | 79 | <br>
+Number of records: 3 <br>
+Generated on 2026-12-26
+
+===== SAVING REPORTS ===== <br>
+CSV file saved: C:\Users\jepht\OneDrive\Desktop\dcit201-assignment2-php-22467966\q4-abstraction/output/student_scores.csv <br>
+Markdown file saved: C:\Users\jepht\OneDrive\Desktop\dcit201-assignment2-php-22467966\q4-abstraction/output/student_scores.md
+
+===== ABSTRACT CLASS TEST ===== <br>
+Error: Cannot instantiate ReportExporter because it is abstract.
+
+===== TEST COMPLETE =====
+
+ 1. Why is "export()" final while "formatHeader()" and "formatRow()" are abstract? <br>
+The "export()" method is final to ensure all exporters follow the same process of generating the header, rows and footer. The "formatHeader()" and "formatRow()" methods are abstract because each exporter needs its own formatting style.
+
+ 2. Compare the interface, abstract class and trait: <br>
+- *Interface ("Exportable"):* Defines the methods every exporter must implement. <br>
+- *Abstract class ("ReportExporter"):* Provides shared properties and methods, including the main export process. <br>
+- *Trait ("Timestampable"):* Provides the reusable "stamp()" method for adding the generation date.
+
 ### AI Usage
 I used ChatGPT as an during this assignment. It helped me understand object-oriented programming concepts in PHP, provided guidance on writing and structuring my code, explained how different methods and properties work, and assisted me in identifying and correcting programming errors. I also used it to understand the requirements and test my solutions. I reviewed the code and used the explanations to improve my understanding of the concepts.
